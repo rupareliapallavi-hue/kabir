@@ -51,5 +51,4 @@ if st.button("submit"):
     else:
         st.error("you failed ")
         st.write(marks)
-
-
+                           
